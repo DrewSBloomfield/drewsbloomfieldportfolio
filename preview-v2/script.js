@@ -1,8 +1,8 @@
 const films={
-  'film-03':{title:'Film Project 03',role:'Credits to be added',id:'mn4BChB8EQo',description:'Project description to be added.'},
-  'film-04':{title:'Film Project 04',role:'Credits to be added',id:'Dypy-ET0DJU',description:'Project description to be added.'},
-  'film-05':{title:'Film Project 05',role:'Credits to be added',id:'u36aahTYdBo',description:'Project description to be added.'},
-  'film-06':{title:'Film Project 06',role:'Credits to be added',id:'E_ti3zQid24',description:'Project description to be added.'},
+  'film-03':{title:"The Life Story of Linda Bloomfield",role:'Camera / Editor',id:'mn4BChB8EQo',description:"A personal life story documentary that I filmed and edited to preserve Linda Bloomfield’s memories and experiences for future generations."},
+  'film-04':{title:"The Life Story of Joanne Gruber",role:'Camera / Editor',id:'Dypy-ET0DJU',description:"I filmed and edited this documentary to capture Joanne Gruber’s life story and preserve a record of her personal experiences."},
+  'film-05':{title:"The Life Story of Mary Shaffer",role:'Camera / Editor',id:'u36aahTYdBo',description:"A documentary portrait of Mary Shaffer, filmed and edited by me to preserve her life story and memories."},
+  'film-06':{title:"The Life Story of Roger Bloomfield",role:'Camera / Editor',id:'E_ti3zQid24',description:"I filmed and edited Roger Bloomfield’s life story to create a lasting record of his memories and experiences."},
   pages:{title:'Pages',role:'Director / Editor',id:'ia1pxspCJ8E',description:'A film made for my older sister’s wedding, set to a song written by my dad. The goal was to create something emotional and tearjerking.'},
   'data-op':{title:'DATA OP',role:'Director / Writer',id:'oAjmPuEGb8M',description:'Project description and creative reflection to be added.'},
   'pineapple-incident':{title:'The Pineapple Incident',role:'Editor / Actor for John',id:'WtntfiZmZZ4',description:'\'The Pineapple Incident\' is a satirical short, written by the Actor for Maria and Directed by a classmate, and edited by me, as a project for our Audio for Digital Film class. It is a play on old fashioned Hollywood films and the absurdity of discussions about pizza.'}
