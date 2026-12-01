@@ -1,4 +1,6 @@
 const films={
+'film-07':{title:'Film Project 07',role:'Credits to be added',id:'QIbOkLLEW4s',description:'Project description to be added.'},
+'film-08':{title:'Film Project 08',role:'Credits to be added',id:'bsg00_u29P0',description:'Project description to be added.'},
   'film-03':{title:"The Life Story of Linda Bloomfield",role:'Camera / Editor',id:'mn4BChB8EQo',description:"A personal life story documentary that I filmed and edited to preserve Linda Bloomfield’s memories and experiences for future generations. The project was intended to give her personal recollections a lasting place in the family’s history."},
   'film-04':{title:"The Life Story of Joanne Gruber",role:'Camera / Editor',id:'Dypy-ET0DJU',description:"I filmed and edited this documentary to capture Joanne Gruber’s life story and preserve a record of her personal experiences. My goal was to create a meaningful record that could be revisited and shared over time."},
   'film-05':{title:"The Life Story of Mary Shaffer",role:'Camera / Editor',id:'u36aahTYdBo',description:"A documentary portrait of Mary Shaffer, filmed and edited by me to preserve her life story and memories. The project reflects my interest in using filmmaking to document personal histories."},
