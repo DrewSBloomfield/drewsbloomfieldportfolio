@@ -28,7 +28,7 @@ document.querySelectorAll('[data-film]').forEach(button=>{
     roleNode.hidden=/^(FILM PROJECT|Credits to be added)$/i.test(role);
     const descriptionNode=document.getElementById('dialog-description');
     descriptionNode.textContent=description;
-    document.getElementById('dialog-process').textContent=card?.querySelector('.project-process-text')?.textContent.trim() || '';
+
     descriptionNode.hidden=/^(Project description|Project synopsis)/i.test(description) && /placeholder|to be (added|supplied)/i.test(description);
     const link=document.getElementById('dialog-link');
     link.href='https://youtu.be/'+film.id;
